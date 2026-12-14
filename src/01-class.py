@@ -6,7 +6,7 @@ load_dotenv()
 client = anthropic.Anthropic()
 
 response = client.messages.create(
-    model="claude-sonnet-5-5",
+    model="claude-haiku-5-5",
     max_tokens=300,
     messages=[
         {"role": "user", "content": "Write a short story about a robot learning to dance."}
