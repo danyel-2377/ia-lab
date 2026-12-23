@@ -38,4 +38,8 @@ def main():
         cost = get_cost(model_choice, final_msg.usage.input_tokens, final_msg.usage.output_tokens)
         save_costs_to_csv(model_choice, final_msg.usage.input_tokens, final_msg.usage.output_tokens, round(cost, 10))
 
+        print(f"Input tokens: {final_msg.usage.input_tokens}")
+        print(f"Output tokens: {final_msg.usage.output_tokens}")
+        print(f"Usage cost: ${cost:.6f}")
+
 main()
